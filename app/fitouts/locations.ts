@@ -39,7 +39,7 @@ export const LOCATIONS: Location[] = [
     licensed: true,
     heroImage: "/images/eveleigh.png",
     heroAlt: "Hallmarc commercial fitout, The Eveleigh display suite, Broadbeach Gold Coast",
-    title: "Fitouts Gold Coast — Retail, Commercial & Hospitality | Hallmarc National Fitouts",
+    title: "Retail & Commercial Fitouts Gold Coast",
     metaDescription:
       "Gold Coast fitout company for retail, commercial and hospitality projects. In-house joinery, senior-led delivery, licensed builders. Based in Arundel. Talk to Hallmarc.",
     h1: "Fitouts on the Gold Coast",
@@ -70,7 +70,7 @@ export const LOCATIONS: Location[] = [
     licensed: true,
     heroImage: "/images/nudie1.jpg",
     heroAlt: "Hallmarc retail fitout, Nudie Jeans, James Street Brisbane",
-    title: "Commercial, Retail & Hospitality Fitouts Brisbane | Hallmarc National Fitouts",
+    title: "Commercial & Retail Fitouts Brisbane",
     metaDescription:
       "Brisbane fitout company delivering retail, commercial and hospitality projects with in-house joinery and senior-led project management. Licensed builders. Talk to Hallmarc.",
     h1: "Fitouts in Brisbane",
@@ -102,7 +102,7 @@ export const LOCATIONS: Location[] = [
     licensed: true,
     heroImage: "/images/stylerunner_hero.jpg",
     heroAlt: "Hallmarc retail fitout, Stylerunner, New South Wales",
-    title: "Retail, Commercial & Hospitality Fitouts Sydney | Hallmarc National Fitouts",
+    title: "Retail & Commercial Fitouts Sydney",
     metaDescription:
       "Sydney and NSW fitout delivery for retail, commercial and hospitality. In-house joinery, senior-led project management, national multi-site rollouts. Talk to Hallmarc.",
     h1: "Fitouts in Sydney",
@@ -133,7 +133,7 @@ export const LOCATIONS: Location[] = [
     licensed: true,
     heroImage: "/images/terminus.jpg",
     heroAlt: "Hallmarc hospitality fitout, Terminus Hotel, Victoria",
-    title: "Retail, Commercial & Hospitality Fitouts Melbourne | Hallmarc National Fitouts",
+    title: "Hospitality & Retail Fitouts Melbourne",
     metaDescription:
       "Melbourne and Victoria fitout delivery for retail, commercial and hospitality. Licensed builders, in-house joinery, senior-led project management. Talk to Hallmarc.",
     h1: "Fitouts in Melbourne",
@@ -164,7 +164,7 @@ export const LOCATIONS: Location[] = [
     licensed: true,
     heroImage: "/images/retail_xo.jpg",
     heroAlt: "Hallmarc retail fitout, South Australia",
-    title: "Retail, Commercial & Hospitality Fitouts Adelaide | Hallmarc National Fitouts",
+    title: "Commercial & Retail Fitouts Adelaide",
     metaDescription:
       "Adelaide and South Australia fitout delivery for retail, commercial and hospitality. Licensed builders, in-house joinery, senior-led delivery. Talk to Hallmarc.",
     h1: "Fitouts in Adelaide",
@@ -194,7 +194,7 @@ export const LOCATIONS: Location[] = [
     licensed: true,
     heroImage: "/images/dissh1.jpg",
     heroAlt: "Hallmarc commercial fitout, Western Australia",
-    title: "Retail, Commercial & Hospitality Fitouts Perth | Hallmarc National Fitouts",
+    title: "Commercial & Retail Fitouts Perth",
     metaDescription:
       "Perth and Western Australia fitout delivery for retail, commercial and hospitality. Licensed builders, in-house joinery, senior-led national delivery. Talk to Hallmarc.",
     h1: "Fitouts in Perth",
@@ -225,7 +225,7 @@ export const LOCATIONS: Location[] = [
     licensed: true,
     heroImage: "/images/zambrero.jpg",
     heroAlt: "Hallmarc hospitality fitout, Northern Territory",
-    title: "Retail, Commercial & Hospitality Fitouts Darwin | Hallmarc National Fitouts",
+    title: "Shopfitting & Fitouts Darwin",
     metaDescription:
       "Darwin and Northern Territory fitout delivery for retail, commercial and hospitality. In-house joinery, senior-led national delivery, multi-site rollouts. Talk to Hallmarc.",
     h1: "Fitouts in Darwin",
