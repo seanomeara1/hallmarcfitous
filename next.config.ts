@@ -15,6 +15,9 @@ const nextConfig: NextConfig = {
       { source: "/contact-us", destination: "/#enquire", permanent: true },
       { source: "/services", destination: "/", permanent: true },
       { source: "/work-with-hallmarc", destination: "/partners", permanent: true },
+      { source: "/contact", destination: "/#enquire", permanent: true },
+      { source: "/contact/:path*", destination: "/#enquire", permanent: true },
+      { source: "/cart", destination: "/", permanent: true },
 
       // Old brand domain → canonical host (permanent 301, not 302 — preserves ranking authority).
       // Requires hallmarcnp.com.au + www to be added as domains on this Vercel project.
