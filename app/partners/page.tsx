@@ -4,7 +4,7 @@ import SectionLabel from "@/components/SectionLabel";
 import EnquiryForm from "@/components/EnquiryForm";
 
 export const metadata: Metadata = {
-  title: "Partners - Architects, Interior Designers & Project Managers",
+  title: "Partners: Architects, Designers & PMs",
   description:
     "A delivery partner for architects, interior designers and project managers. We build what you designed - no substitutions without approval.",
   alternates: { canonical: "/partners" },

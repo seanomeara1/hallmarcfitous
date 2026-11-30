@@ -24,7 +24,7 @@ export async function generateMetadata({
     description: loc.metaDescription,
     alternates: { canonical: `/fitouts/${loc.slug}` },
     openGraph: {
-      title: loc.title,
+      title: `${loc.title} | Hallmarc National Fitouts`,
       description: loc.metaDescription,
       url: `/fitouts/${loc.slug}`,
       type: "website",
